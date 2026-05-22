@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        @keyframes daman {
+            10%{
+            transform: scale(1.2);
+            }
+            20%{
+                transform: translateX(300px);
+                
+                
+            }
+            30%{
+                transform: rotateZ(360deg);
+               
+            }
+             60%{
+                    transform: translateY(100px);
+                }
+                /* 100%{
+                    transform: translateX(300px);
+                } */
+        }
+        .daman{
+            height: 100px;
+            width: 100px;
+            /* background-color: blue;
+            color: aliceblue;
+            font-weight: bold; */
+            border-radius: 20px;
+            padding:40px;
+            margin: 40px;
+            /* font-size: 40px; */
+            animation-name: daman;
+            animation-duration: 2s;
+            animation-fill-mode: forwards;
+          animation-iteration-count: infinite;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="daman"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-gq8D8cZ6GlB2RYt9xObxiObx847dtorb_w&s" alt=""></div>
+   
+</body>
+</html>
